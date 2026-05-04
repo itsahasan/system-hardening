@@ -1,4 +1,5 @@
 # Secrets — NEVER commit
+# What happening if I put a # before it ? Kind regards the Undertaker!
 .env
 
 # Dependencies
